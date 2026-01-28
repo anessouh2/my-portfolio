@@ -1,0 +1,109 @@
+.welcom{ 
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hello {
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+.hello , .im , .anes{
+    color: #2A2520;
+    font-family: 'Impact';
+    letter-spacing: 4px;
+    text-align: center;   
+    margin: 0;             
+    font-size: clamp(4rem, 12vw, 10rem);       
+    line-height: 1.1;    
+    font-weight: 200;
+}
+
+.im {
+    text-align: center;
+    display: block;
+    margin: 0;
+    font-size: clamp(4rem, 12vw, 10rem);
+}
+
+.anes {
+    color: #FFFFFF;
+    text-align: center;
+    display: block;
+    margin: 0;
+    font-size: clamp(4rem, 12vw, 10rem);
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.HELLO {
+    padding-right: 20px;
+}
+
+.world {
+    padding-left: 0;
+}
+
+/* Desktop Layout */
+@media (min-width: 992px) {
+    .welcom {
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .hello, .im, .anes {
+        text-align: left;
+    }
+
+    .span {
+        justify-content: flex-start;
+    }
+
+    .HELLO {
+        padding-right: 30px;
+    }
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 991px) {
+    .hello, .im, .anes {
+        font-size: clamp(5rem, 10vw, 8rem);
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .hello {
+        margin-bottom: 15px;
+    }
+
+    .span {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .HELLO {
+        padding-right: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .hello, .im, .anes {
+        font-size: clamp(3rem, 10vw, 5rem);
+        letter-spacing: 2px;
+    }
+}
